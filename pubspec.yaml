@@ -1,0 +1,65 @@
+name: lotto_lectoescritura
+description: Astuto ABC - juego infantil de emparejamiento de sílabas, palabras y palabras con dibujos, 100% local.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Gestión de estado
+  provider: ^6.1.2
+
+  # Persistencia 100% local
+  sqflite: ^2.3.3+2
+  path_provider: ^2.1.3
+  path: ^1.9.0
+
+  # Audio (efectos cortos, sin texto a voz)
+  audioplayers: ^6.1.0
+
+  # Celebración al completar un nivel
+  confetti: ^0.7.0
+
+  # Elegir imágenes de la galería (solo galería, sin cámara)
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/sounds/
+    - assets/seed_images/
+    - assets/fonts/
+    # Imágenes de las palabras precargadas (nombre de fichero = palabra).
+    - Imagenes_Base/
+    # Licencia incluida con el programa.
+    - LICENSE
+    - LICENSE-MIT
+
+  # Tres estilos tipográficos claros para lectoescritura:
+  #  - Fredoka:  letra "palo" redondeada, ideal para MAYÚSCULAS
+  #  - Nunito:   letra imprenta limpia, ideal para minúsculas
+  #  - PlaywriteES: letra escolar / ligada (España)
+  fonts:
+    - family: Fredoka
+      fonts:
+        - asset: assets/fonts/Fredoka-Regular.ttf
+        - asset: assets/fonts/Fredoka-Bold.ttf
+          weight: 700
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito-Regular.ttf
+        - asset: assets/fonts/Nunito-Bold.ttf
+          weight: 700
+    - family: PlaywriteES
+      fonts:
+        - asset: assets/fonts/PlaywriteES-Regular.ttf
