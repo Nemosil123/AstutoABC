@@ -1,0 +1,1 @@
+Juego infantil de lectoescritura tipo lotto; sílabas, palabras y dibujos así como herramienta para generar listas de mejora lectoescrititura. Diferentes niveles, diferentes tipos de letra y estadísticas de evolución del niño.

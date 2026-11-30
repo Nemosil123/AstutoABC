@@ -1,4 +1,4 @@
-gradle-wrapper.jar
+# gradle-wrapper.jar debe estar versionado para checkouts limpios/F-Droid
 /.gradle
 /captures/
 /gradlew

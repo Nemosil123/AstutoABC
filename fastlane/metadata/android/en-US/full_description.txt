@@ -1,0 +1,9 @@
+Astuto ABC is a kids' literacy lotto game, 100 % local, offline, without text-to-speech. Designed for Android tablets in landscape.
+
+Match syllables, words and words with pictures. Four difficulty levels: Piedra 1x4, Bronce 2x4, Plata 2x5 and Oro 4x5. Three type styles for literacy: uppercase, lowercase and school/joined lettering. Short sound effects, no text-to-speech.
+
+Parents Zone: My Lists to create, edit and delete lists of syllables, words or words with pictures; gallery images; preloaded lists; automatic word generation; child progress with history, time, tiles and records; legal information.
+
+100 % local persistence with SQLite. No cloud services. No Internet permission. No ads or tracking. Gallery permissions are used only to choose word images.
+
+Free software under GNU GPL v3 only (GPL-3.0-only). Copyright (C) 2026 Jorge Maganto. License included; fonts under OFL-1.1 with their licenses.

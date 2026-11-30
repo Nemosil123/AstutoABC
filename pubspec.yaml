@@ -1,4 +1,4 @@
-name: lotto_lectoescritura
+name: astutoabc
 description: Astuto ABC - juego infantil de emparejamiento de sílabas, palabras y palabras con dibujos, 100% local.
 publish_to: 'none'
 version: 1.0.0+1
@@ -43,7 +43,6 @@ flutter:
     - Imagenes_Base/
     # Licencia incluida con el programa.
     - LICENSE
-    - LICENSE-MIT
 
   # Tres estilos tipográficos claros para lectoescritura:
   #  - Fredoka:  letra "palo" redondeada, ideal para MAYÚSCULAS

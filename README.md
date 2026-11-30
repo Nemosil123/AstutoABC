@@ -4,12 +4,13 @@
 > **palabras** y **palabras con dibujos**. 100 % local, sin conexión ni texto
 > a voz. Pensado para tablets Android en horizontal.
 
-Aplicación **Flutter + Android** (`lotto_lectoescritura`). Nombre de la app:
-**Astuto ABC 1.0.0**.
+Aplicación **Flutter + Android** (`astutoabc`). Nombre de la app:
+**Astuto ABC 1.0.0**. Android `applicationId`/`namespace`:
+**`com.lottopablo.astutoabc`**.
 
 - **Autoría:** Creado por **Jorge Maganto © 2026** — jmaganto@hotmail.com
-- **Licencia:** Software libre bajo **licencia GNU GPL v3 (o MIT)**. Ver
-  [`LICENSE`](LICENSE) (GNU GPL v3) y [`LICENSE-MIT`](LICENSE-MIT).
+- **Licencia:** Software libre bajo **GNU GPL v3 only** (`GPL-3.0-only`). Ver
+  [`LICENSE`](LICENSE).
 - **Código fuente:** https://github.com/Nemosil123/AstutoABC
 
 ---
@@ -100,10 +101,10 @@ flutter build apk --release
 
 Salida: **`build/app/outputs/flutter-apk/app-release.apk`**.
 
-> **Firma**: por defecto el proyecto firma `release` con la clave **debug**
-> (`signingConfigs.debug`, configuración Flutter). El APK es válido para
-> instalar/redistribuir (sideload). Para **Google Play** crea tu propio
-> keystore de release y configura `signingConfig` en `android/app/build.gradle.kts`.
+> **Firma**: `release` no usa `signingConfigs.debug`; el proyecto deja el APK
+> sin firmar para que **F-Droid** firme con su propia clave. Para un APK propio
+> o Google Play crea tu keystore fuera de git (`key.properties` no versionado)
+> y configura `signingConfig`; **nunca** commitees keystore ni contraseñas.
 
 ## Comprobar
 
@@ -119,7 +120,7 @@ flutter test
 ```
 lib/
   main.dart            inicializa BD + audio
-  app.dart             MaterialApp "Astuto ABC"
+  app.dart             MaterialApp "Astuto ABC" (clase `AstutoApp`)
   legal/app_license.dart   autoría + licencia (Acerca de...)
   database/            sqflite (DatabaseHelper) + SeedData (listas de fábrica)
   models/              Item, LottoList, ListType, LetterCase, Difficulty, GameHistory
@@ -130,7 +131,7 @@ lib/
   utils/               ImageStore, list_parser, SyllableGenerator, SoundEffects
 assets/                sounds, seed_images, fonts
 Imagenes_Base/         20 PNG de palabras (asset)
-android/               proyecto Android (label "Astuto ABC", @mipmap/ic_launcher)
+android/               proyecto Android (label "Astuto ABC", @mipmap/ic_launcher, applicationId com.lottopablo.astutoabc)
 test/                  tests
 tool/                  scripts (icono, cabecera de licencia)
 docs/                  arquitectura técnica + funcionalidad
@@ -141,10 +142,9 @@ docs/                  arquitectura técnica + funcionalidad
 ## Licencia
 
 **Astuto ABC** es software libre: puedes redistribuirlo y/o modificarlo bajo los
-términos de la **Licencia Pública General de GNU v3** publicada por la Free
-Software Foundation (o, a tu elección, **MIT**; ver `LICENSE-MIT`). Se distribuye
-con la esperanza de que sea útil, pero **SIN NINGUNA GARANTÍA**. Texto completo
-en [`LICENSE`](LICENSE).
+términos de la **Licencia Pública General de GNU v3** (`GPL-3.0-only`) publicada
+por la Free Software Foundation. Se distribuye con la esperanza de que sea útil,
+pero **SIN NINGUNA GARANTÍA**. Texto completo en [`LICENSE`](LICENSE).
 
 Todos los ficheros de código incluyen la cabecera GNU GPL v3. Licencia en la app:
 **Zona de Padres → Acerca de...**.

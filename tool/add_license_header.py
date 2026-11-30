@@ -1,4 +1,15 @@
-"""Añade la cabecera de licencia GNU GPL v3 a todos los ficheros de código.
+# Astuto ABC - Aplicación educativa de lectoescritura
+# Copyright (C) 2026 Jorge Maganto
+#
+# Este programa es software libre: puedes redistribuirlo y/o modificarlo
+# bajo los términos de la Licencia Pública General de GNU publicada por
+# la Free Software Foundation, versión 3 de la Licencia.
+#
+# Este programa se distribuye con la esperanza de que sea útil,
+# pero SIN NINGUNA GARANTÍA. Consulta la Licencia Pública General de GNU
+# para más detalles (archivo LICENSE incluido con este programa).
+
+"""Añade la cabecera de licencia GNU GPL v3 only a todos los ficheros de código.
 
 Idempotente: no duplica la cabecera si ya está presente.
 """
@@ -11,8 +22,7 @@ HEADER = """// Astuto ABC - Aplicación educativa de lectoescritura
 //
 // Este programa es software libre: puedes redistribuirlo y/o modificarlo
 // bajo los términos de la Licencia Pública General de GNU publicada por
-// la Free Software Foundation, ya sea la versión 3 de la Licencia, o
-// (a tu elección) cualquier versión posterior.
+// la Free Software Foundation, versión 3 de la Licencia.
 //
 // Este programa se distribuye con la esperanza de que sea útil,
 // pero SIN NINGUNA GARANTÍA. Consulta la Licencia Pública General de GNU

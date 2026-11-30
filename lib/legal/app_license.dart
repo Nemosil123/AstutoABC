@@ -3,8 +3,7 @@
 //
 // Este programa es software libre: puedes redistribuirlo y/o modificarlo
 // bajo los términos de la Licencia Pública General de GNU publicada por
-// la Free Software Foundation, ya sea la versión 3 de la Licencia, o
-// (a tu elección) cualquier versión posterior.
+// la Free Software Foundation, versión 3 de la Licencia.
 //
 // Este programa se distribuye con la esperanza de que sea útil,
 // pero SIN NINGUNA GARANTÍA. Consulta la Licencia Pública General de GNU
@@ -12,7 +11,7 @@
 
 /// Información legal de **Astuto ABC**: autoría y licencia.
 ///
-/// La aplicación es software libre bajo **GNU GPL v3** (o MIT, a elección).
+/// La aplicación es software libre bajo **GNU GPL v3 only**.
 /// El texto completo de la licencia GNU GPL v3 está en el fichero `LICENSE`
 /// incluido con el programa.
 class AppLicense {
@@ -35,7 +34,7 @@ class AppLicense {
 
   /// Tipo de licencia.
   static const String licenseType =
-      'Software libre bajo licencia GNU GPL v3 (o MIT)';
+      'Software libre bajo licencia GNU GPL v3 only';
 
   /// Repositorio del proyecto.
   static const String repoUrl = 'https://github.com/Nemosil123/AstutoABC';
@@ -47,8 +46,7 @@ class AppLicense {
   static const String licenseNotice = '''
 Este programa es software libre: puedes redistribuirlo y/o modificarlo
 bajo los términos de la Licencia Pública General de GNU publicada por
-la Free Software Foundation, ya sea la versión 3 de la Licencia, o
-(a tu elección) cualquier versión posterior.
+la Free Software Foundation, versión 3 de la Licencia.
 
 Este programa se distribuye con la esperanza de que sea útil,
 pero SIN NINGUNA GARANTÍA. Consulta la Licencia Pública General de GNU

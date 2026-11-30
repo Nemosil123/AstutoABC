@@ -1,0 +1,13 @@
+Astuto ABC es un juego infantil de lectoescritura tipo lotto, 100 % local, sin conexión ni texto a voz. Pensado para tablets Android 10-12 pulgadas en horizontal.
+
+Trabaja para mejorar la diferenciación de letras y fonemas confusos para el niño: p/b, q/p, l/t, etc.
+
+Diferentes niveles retadores para el niño, así como diferentes tipos de letra y estadísticas de evolución del niño para ver el avance.
+
+Empareja sílabas, palabras y palabras con dibujos. Cuatro niveles de dificultad: Piedra 1x4, Bronce 2x4, Plata 2x5 y Oro 4x5. Tres estilos tipográficos para lectoescritura: MAYÚSCULAS, minúsculas y letra escolar/ligada. Efectos de sonido cortos, sin texto a voz.
+
+Zona de Padres: Mis Listas para crear, editar y borrar listas de sílabas, palabras o palabras con dibujos; imágenes de la galería; listas precargadas; crear palabras automáticamente; progreso del peque con histórico, tiempo, fichas y récord; información legal.
+
+Persistencia 100 % local con SQLite. Sin servicios en la nube. Sin permisos de Internet. Sin publicidad ni seguimiento. Los permisos de galería se usan solo para elegir imágenes de palabras.
+
+Software libre bajo GNU GPL v3 only (GPL-3.0-only). Copyright (C) 2026 Jorge Maganto. Licencia incluida; fuentes bajo OFL-1.1 con sus licencias.

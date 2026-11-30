@@ -3,8 +3,7 @@
 //
 // Este programa es software libre: puedes redistribuirlo y/o modificarlo
 // bajo los términos de la Licencia Pública General de GNU publicada por
-// la Free Software Foundation, ya sea la versión 3 de la Licencia, o
-// (a tu elección) cualquier versión posterior.
+// la Free Software Foundation, versión 3 de la Licencia.
 //
 // Este programa se distribuye con la esperanza de que sea útil,
 // pero SIN NINGUNA GARANTÍA. Consulta la Licencia Pública General de GNU
@@ -15,15 +14,15 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
 
-import 'package:lotto_lectoescritura/models/difficulty.dart';
-import 'package:lotto_lectoescritura/models/item.dart';
-import 'package:lotto_lectoescritura/models/letter_case.dart';
-import 'package:lotto_lectoescritura/models/list_type.dart';
-import 'package:lotto_lectoescritura/models/lotto_list.dart';
-import 'package:lotto_lectoescritura/providers/history_provider.dart';
-import 'package:lotto_lectoescritura/screens/game_screen.dart';
-import 'package:lotto_lectoescritura/theme/app_theme.dart';
-import 'package:lotto_lectoescritura/utils/sound_effects.dart';
+import 'package:astutoabc/models/difficulty.dart';
+import 'package:astutoabc/models/item.dart';
+import 'package:astutoabc/models/letter_case.dart';
+import 'package:astutoabc/models/list_type.dart';
+import 'package:astutoabc/models/lotto_list.dart';
+import 'package:astutoabc/providers/history_provider.dart';
+import 'package:astutoabc/screens/game_screen.dart';
+import 'package:astutoabc/theme/app_theme.dart';
+import 'package:astutoabc/utils/sound_effects.dart';
 
 LottoList makeList(int count) {
   return LottoList(
